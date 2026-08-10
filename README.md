@@ -29,6 +29,7 @@ graph TD
     C -->|Query Data| D[(SQLite Database)]
     C -->|Compile Data| E[PDF Report Generator]
     E -->|Return Daily Log PDF| A
+'''
 🚀 Key Features(Temel Özellikler)HOS & ELD Compliance Monitoring:
 
  Real-time tracking of driver statuses (Off Duty, Sleeper Berth, Driving, On Duty) with automated violation warnings (e.g., Driving Limit Exceeded).
