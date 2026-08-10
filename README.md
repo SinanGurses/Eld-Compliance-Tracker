@@ -4,6 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg?style=for-the-badge&logo=python)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-Framework-green.svg?style=for-the-badge&logo=django)](https://www.djangoproject.com/)
 [![React](https://img.shields.io/badge/React.js-Frontend-blue.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 A professional full-stack web application designed to monitor, analyze, and optimize heavy-duty truck drivers' **Hours of Service (HOS)** regulations, route tracking, and automated **Driver's Daily Log PDF generation**.  
 *(Ağır vasıta şoförlerinin **HOS (Hizmet Saatleri)** regülasyonlarını, rota takibini ve otomatik **Sürücü Günlük Raporu (PDF) oluşturma** süreçlerini yönetmek için tasarlanmış profesyonel bir full-stack web uygulamasıdır.)*
@@ -23,12 +24,11 @@ The **ELD Compliance Tracker** is built to solve complex logistical challenges b
 
 ```mermaid
 graph TD
-    Client["React Frontend (Dashboard & Map)"] -->|1. HTTP Request / Route Data| API["Django REST API (Backend)"]
-    API -->|2. HOS Rule Engine Calculation| Logic["Compliance & Route Logic"]
-    Logic -->|3. Check Limits & Rest Times| DB[(Database / SQLite)]
-    Logic -->|4. Generate Official Data| PDF["PDF Report Generator"]
-    PDF -->|5. Return Daily Log / Analysis PDF| Client
-'''
+    A[React Frontend] -->|HTTP Request| B[Django REST API]
+    B -->|Process HOS Rules| C[Compliance Logic Engine]
+    C -->|Query Data| D[(SQLite Database)]
+    C -->|Compile Data| E[PDF Report Generator]
+    E -->|Return Daily Log PDF| A
 🚀 Key Features(Temel Özellikler)HOS & ELD Compliance Monitoring:
 
  Real-time tracking of driver statuses (Off Duty, Sleeper Berth, Driving, On Duty) with automated violation warnings (e.g., Driving Limit Exceeded).
