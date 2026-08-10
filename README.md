@@ -29,7 +29,7 @@ graph TD
     C -->|Query Data| D[(SQLite Database)]
     C -->|Compile Data| E[PDF Report Generator]
     E -->|Return Daily Log PDF| A
-
+```
 
 🚀 Key Features(Temel Özellikler)HOS & ELD Compliance Monitoring:
 
