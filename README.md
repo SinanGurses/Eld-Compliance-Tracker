@@ -31,6 +31,8 @@ graph TD
     E -->|Return Daily Log PDF| A
 ```
 
+
+
 🚀 Key Features(Temel Özellikler)HOS & ELD Compliance Monitoring:
 
  Real-time tracking of driver statuses (Off Duty, Sleeper Berth, Driving, On Duty) with automated violation warnings (e.g., Driving Limit Exceeded).
@@ -50,8 +52,10 @@ Interactive Mapping: Built-in route visualization displaying pickup and dropoff 
 (İnteraktif Haritalama: Uzun mesafe güzergahlarındaki yükleme ve teslimat noktalarını gösteren dahili rota görselleştirmesi.)
 
 
+
 🛠️ Technical Stack
 (Teknoloji Yığını)
+
 
 Backend: Python, Django, Django REST Framework (DRF) (Güçlü kural motoru ve veri yönetimi için)
 
@@ -61,8 +65,10 @@ Database: SQLite / PostgreSQL (Veri saklama ve loglama)
 
 Reporting: ReportLab / Dynamic PDF Generation (Resmi cetelek ve analiz raporlarının PDF çıktısı için)
 
+
 📂 Project Structure
 (Proje Klasör Yapısı)
+
 
 Eld-Compliance-Tracker/
 │
@@ -99,8 +105,10 @@ cd frontend
 npm install
 npm run dev  # or npm start
 
+
 📄 Sample PDF Output Overview
 (Örnek PDF Çıktısı Genel Bakışı)
+
 
 The application generates official logs containing structured event timelines such as:
 
@@ -109,8 +117,10 @@ The application generates official logs containing structured event timelines su
 09:00 - 09:30: Fueling & 30-Min Break
 12:30 - 22:30: 10-Hour Mandatory Rest
 
+
 📝 License
 (Lisans)
+
 
 This project is open-source and available under the MIT License.
 
